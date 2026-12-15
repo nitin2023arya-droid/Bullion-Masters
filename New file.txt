@@ -1,0 +1,15 @@
+your-repo/
+├── index.html                    ← kept at root (source of truth)
+├── css/
+├── js/
+│   ├── native.js                 ← NEW (bridge to Capacitor)
+│   ├── exportImport.js           ← modified
+│   ├── pdf.js                    ← rewritten with jsPDF
+│   └── ... (unchanged)
+├── scripts/
+│   └── copy-web.js               ← NEW (copies web → www/)
+├── package.json                  ← NEW
+├── capacitor.config.json         ← NEW
+├── .github/workflows/
+│   └── build-apk.yml             ← NEW
+└── www/                          ← generated (gitignored)
