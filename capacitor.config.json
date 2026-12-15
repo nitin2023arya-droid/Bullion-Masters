@@ -1,0 +1,12 @@
+{
+  "appId": "com.billion.ledger",
+  "appName": "Billion Ledger",
+  "webDir": "www",
+  "backgroundColor": "#0e1014",
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "native",
+      "style": "DARK"
+    }
+  }
+}
